@@ -1,0 +1,1 @@
+export const SERVICE_TEMPLATE_NAME_LENGTH = 80;

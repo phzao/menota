@@ -1,0 +1,1132 @@
+{
+  "certificates": [
+    {
+      "file": "intermediate-02da2a690ec59131.crt",
+      "sha256": "02da2a690ec5913196a0cc98224e63786c5a9a8720e2855f4fd31c93d39f4373",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=Autoridade Certificadora SERPRORFBv5"
+    },
+    {
+      "file": "intermediate-04eca41208b00f7c.crt",
+      "sha256": "04eca41208b00f7c3032ed4ab48b45f451a8f80c2f57bd7fe293d9c58966eeb4",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC VALID RFB v5"
+    },
+    {
+      "file": "intermediate-0516cba429d2a48c.crt",
+      "sha256": "0516cba429d2a48c49a71d9fb58ac03e14c38fbe4c92071d40a1bd656005e54a",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=Autoridade Certificadora do SERPRO SSLv1"
+    },
+    {
+      "file": "intermediate-0568191891556648.crt",
+      "sha256": "056819189155664834661d388a0d87ca304570e4fd82d3386890ae088b232df0",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC SOLUTI SSL EV G3"
+    },
+    {
+      "file": "intermediate-0825b1f4c6a5b65d.crt",
+      "sha256": "0825b1f4c6a5b65d8031b684f4b414c1b6844afa7e868880eb2afe9aae25426d",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC DIGITAL MAIS"
+    },
+    {
+      "file": "intermediate-091082ededfdc9f7.crt",
+      "sha256": "091082ededfdc9f745fc7662544bcf7648af5f06064542e4dc81db0dd91ccc8f",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC Certisign Multipla CodeSigning"
+    },
+    {
+      "file": "intermediate-0abc603282bd56ca.crt",
+      "sha256": "0abc603282bd56ca1b06436b56f73f1a5bb6a0b5e8ace50fc7092ea8028700ba",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Instituto Nacional de Metrologia Qualidade e Tecnologia INMETRO, CN=AC Certisign OM-BR"
+    },
+    {
+      "file": "intermediate-0ccdf1c1db52d39c.crt",
+      "sha256": "0ccdf1c1db52d39c1b51a055b07bb350440eecad2cd681a22306865b7c9b0155",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC SOLUTI Multipla TIMESTAMPING v5"
+    },
+    {
+      "file": "intermediate-0d729a801477a7e2.crt",
+      "sha256": "0d729a801477a7e219dfeac7b0d9a8740871cae095dc8e1d0c45e7e6617b8a25",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC SERASA RFB v5"
+    },
+    {
+      "file": "intermediate-0e82a74342e63d0f.crt",
+      "sha256": "0e82a74342e63d0fc01eaf9db4ba0ae9184319a5a078d0fb07078217dcbdfd94",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC VALID PLUS SSL"
+    },
+    {
+      "file": "intermediate-111b136875de1ecb.crt",
+      "sha256": "111b136875de1ecb0bb9a578e62670fe7271fbaad637a27027f41ccf2f06f311",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=SINCOR-SP - Sindicato dos Corretores de Seguros no Estado de SP, CN=AC SINCOR G4"
+    },
+    {
+      "file": "intermediate-126162c1e162dacd.crt",
+      "sha256": "126162c1e162dacddefafe0df88e201bd2395d6ddfeab65c2b1fcd8be0cbc56a",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora ALTERNATIVE"
+    },
+    {
+      "file": "intermediate-13f649a6495797a7.crt",
+      "sha256": "13f649a6495797a76b077f58e3ec815bd568b2144004f7de414237b3b2925e82",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v12, CN=AC SOLUTI Multipla v12"
+    },
+    {
+      "file": "intermediate-1491c0e0103d5710.crt",
+      "sha256": "1491c0e0103d571011e1ae88b7b872b6ab5728c0d3fddc59459f93e305c6a411",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora PRIMECERT v2"
+    },
+    {
+      "file": "intermediate-152b249f77fc86b2.crt",
+      "sha256": "152b249f77fc86b250500962b7533369535d583e042ca6cb4d32ebf0155c44be",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC SyngularID"
+    },
+    {
+      "file": "intermediate-16bd85c9178a2fd0.crt",
+      "sha256": "16bd85c9178a2fd01a836cd73255b8c2ffb67285ac5e616e1d0a7d14b4a3172e",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=CODESIGNING, CN=AC SOLUTI-JUS CODESIGNING v5"
+    },
+    {
+      "file": "intermediate-175fa09d6d9fbb96.crt",
+      "sha256": "175fa09d6d9fbb96a42b2d0a2dca4dd2546a4d2e1fb12281c178a4fbe8e99212",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC Certisign ICP-Brasil SSL G5"
+    },
+    {
+      "file": "intermediate-19e5c2d13d9a723e.crt",
+      "sha256": "19e5c2d13d9a723e8ce8483c36b6eda46e85c6e824c5ba8914de8c47625a6a02",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC Certisign Multipla G8"
+    },
+    {
+      "file": "intermediate-1d2a99779c6a9cad.crt",
+      "sha256": "1d2a99779c6a9cadde21c342ab8f274a9c66f23c3f352f2eef5515004a02cd77",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC MULT v5"
+    },
+    {
+      "file": "intermediate-1e9a23434e7d6760.crt",
+      "sha256": "1e9a23434e7d676076a8f93e1b11a284e1cdeb214b4c42c81de054bb5969eef6",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC LINK RFB v2"
+    },
+    {
+      "file": "intermediate-1f5e0558e0c5c696.crt",
+      "sha256": "1f5e0558e0c5c696adf8d47ce38959269a007e9b9fdb12645541fa7951d5ebb7",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora PRIMECERT"
+    },
+    {
+      "file": "intermediate-1f73e46fbf68ce2c.crt",
+      "sha256": "1f73e46fbf68ce2c339138dcc0ee3c16a0774148b258c406fde0eb44e1ae7a6c",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC EGBA Multipla G2"
+    },
+    {
+      "file": "intermediate-21ddfc37705cad8c.crt",
+      "sha256": "21ddfc37705cad8c8fcdc9e8d9716fed12861f9925015d14706edb2a0459c307",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC Instituto Fenacon G3"
+    },
+    {
+      "file": "intermediate-25d4a0c3018c58c2.crt",
+      "sha256": "25d4a0c3018c58c2996efc8d3be4e4a3481977368d30e963e6728a81b0126f47",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC A DIGIFORTE RFB"
+    },
+    {
+      "file": "intermediate-287a34daf2c4ce93.crt",
+      "sha256": "287a34daf2c4ce9363b522e71a584be64725e4a73918d57d07b02601a2ed6837",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC CACB RFB G2"
+    },
+    {
+      "file": "intermediate-28bac74abfb21068.crt",
+      "sha256": "28bac74abfb21068187ff98dd9e84c7a9dbd7a7bc0a6cf625b229bd5895fb966",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora PROCERTI"
+    },
+    {
+      "file": "intermediate-28dba1bfb8b27f2f.crt",
+      "sha256": "28dba1bfb8b27f2f618522cfb9862a8da41320430ca84dfbd4f82b6256cd5ea5",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC Imprensa Oficial SP RFB SSL"
+    },
+    {
+      "file": "intermediate-2a5ebc4e6c6c23d5.crt",
+      "sha256": "2a5ebc4e6c6c23d59b6e67a0eaed624a159db9829798377f8306a336e0b6bd95",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC CERTIFICA ANAPOLIS v5 G2"
+    },
+    {
+      "file": "intermediate-2aae37b4a4975e1c.crt",
+      "sha256": "2aae37b4a4975e1c6938035fc99e1b7516a47b1b693794d8c8b246105bb42ab4",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, OU=CSPB-7, CN=AC SOLUTI SSL EV G5"
+    },
+    {
+      "file": "intermediate-2bc0c257540a36c2.crt",
+      "sha256": "2bc0c257540a36c2e66d8129fcb3bafe8c3d780622b6a9f7b1abc9ecae5de01c",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC SOLUTI SSL EV G2"
+    },
+    {
+      "file": "intermediate-2c72357c51d1b844.crt",
+      "sha256": "2c72357c51d1b84435847fe7e0066f7cef1e4d397daa58e829597fbcf3e482ad",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v12, CN=AC VALID V12"
+    },
+    {
+      "file": "intermediate-2cc8ebec606ccdbf.crt",
+      "sha256": "2cc8ebec606ccdbfe36ef5deb8798adfdfbaed10c77f592c7f6a0cb03872a827",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=Autoridade Certificadora da Presidencia da Republica v5"
+    },
+    {
+      "file": "intermediate-2d47d85d9d6273cf.crt",
+      "sha256": "2d47d85d9d6273cf5c158a8c43767e4d3d0fdfb68f0e68b7a02fd0eb425654df",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=CODESIGNING, CN=AC CERTISIGN-JUS CODESIGNING G6"
+    },
+    {
+      "file": "intermediate-303ec2af0925c39f.crt",
+      "sha256": "303ec2af0925c39fea55ec0e99d0ec83a9b9867123d21d89ec8f5d4c7b82c2b1",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v12, CN=Autoridade Certificadora SERPRO v5"
+    },
+    {
+      "file": "intermediate-307b93ebd6078df1.crt",
+      "sha256": "307b93ebd6078df118a917140e3e19dbe620286763ebc949fe05592259ac7a28",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC REDE BRASIL v5 G2"
+    },
+    {
+      "file": "intermediate-35d86b8aa52ba394.crt",
+      "sha256": "35d86b8aa52ba394b9be303dbf48cc634e5ec269dc4616ecf31329b427c96ec4",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC CERTMAIS CD"
+    },
+    {
+      "file": "intermediate-36200a21f1041b54.crt",
+      "sha256": "36200a21f1041b5484aefe6fc6397e9c2add1d209cf3d9d528e95d81bb1be20b",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC VALID v5"
+    },
+    {
+      "file": "intermediate-39601b803a37041b.crt",
+      "sha256": "39601b803a37041b3cda97508d56cf3029a451cafb38cb3f6ed7eca43829130a",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC Instituto Fenacon G4"
+    },
+    {
+      "file": "intermediate-42647bc599ab4be8.crt",
+      "sha256": "42647bc599ab4be89c17d40e34ea125d09254756310a911eb2400a6f2995cf4a",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC DIGITALSIGN RFB G2"
+    },
+    {
+      "file": "intermediate-42aa2fc6b3a53412.crt",
+      "sha256": "42aa2fc6b3a534126cfa9d5f99f5e77db816ea7f5d3a03a789f617fa792fda2a",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC SOLUTI Multipla v5 G2"
+    },
+    {
+      "file": "intermediate-4457dfc6eee49e08.crt",
+      "sha256": "4457dfc6eee49e08558afc6544a9cedb73c9be78265283f93ee8f17b05f8f1aa",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC SIC BRASIL"
+    },
+    {
+      "file": "intermediate-45e3a1a74a4b1d8b.crt",
+      "sha256": "45e3a1a74a4b1d8b0c6b015c1a02c61de72caf541e79d8f080acb8b73ddcd09c",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC CONSULTI RFB"
+    },
+    {
+      "file": "intermediate-48bec223315cb0a7.crt",
+      "sha256": "48bec223315cb0a7a86556f02f2b31f82918c94051649d81559b0da1714b0e1c",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC SINCOR RIO RFB G2"
+    },
+    {
+      "file": "intermediate-48e7b93de2bf0030.crt",
+      "sha256": "48e7b93de2bf0030ad5a3a96b3831f130c6f377b74b032cc5b7bc649e170d246",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC CNDL RFB v3"
+    },
+    {
+      "file": "intermediate-49dd38747799c089.crt",
+      "sha256": "49dd38747799c0893b7273175986d193e6f928023c33ec53da202ca4ea7af9b5",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v6, CN=AC SOLUTI-JUS v6"
+    },
+    {
+      "file": "intermediate-4b85ae760e35a8b6.crt",
+      "sha256": "4b85ae760e35a8b687440468112ca170a7541f5daf6c33c9efffb71b44d58592",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC DIGITALSIGN RFB G3"
+    },
+    {
+      "file": "intermediate-4df669ab7d7cf6e7.crt",
+      "sha256": "4df669ab7d7cf6e79f2a4c81e97622ca98fdbc5f6e4078ae4c93364bd0c1d833",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC Certisign RFB G5"
+    },
+    {
+      "file": "intermediate-4fe1d8599fc00f0b.crt",
+      "sha256": "4fe1d8599fc00f0b61b12391c98d97af36bcada115bd894f8755e01e212bc4be",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Instituto Nacional de Tecnologia da Informacao - ITI, CN=Autoridade Certificadora Raiz Brasileira v7"
+    },
+    {
+      "file": "intermediate-508aa54c697403d6.crt",
+      "sha256": "508aa54c697403d672290a7e0221d3b93dc35d7d4f48f922cf7d6f5ed3ce1122",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=ORDEM DOS ADVOGADOS DO BRASIL CONSELHO FEDERAL, CN=AC OAB G4"
+    },
+    {
+      "file": "intermediate-51fb18db32c83821.crt",
+      "sha256": "51fb18db32c838213f45b23e473f5b230ab3b3e5eb864ceac2f246baaada4584",
+      "role": "intermediate",
+      "subject": "C=BR, OU=AC SyngularID, O=ICP-Brasil, CN=AC Solucao Digital Multipla"
+    },
+    {
+      "file": "intermediate-5347dc3594255a4e.crt",
+      "sha256": "5347dc3594255a4e57fd0ad31c13a8a021d132fc9ea35d321d7a0b159504aa98",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC Secretaria da Receita Federal do Brasil v4"
+    },
+    {
+      "file": "intermediate-55162a8676fe92e2.crt",
+      "sha256": "55162a8676fe92e2829738ee73e7fe60a26ad0c8f0c087715be415bade9a717e",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora SAFE-ID BRASIL"
+    },
+    {
+      "file": "intermediate-5595560141b96f79.crt",
+      "sha256": "5595560141b96f79e848561a56fdf5c8f7165b800bd1d467a68d6086a6bff8f6",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC SINCOR RFB G5"
+    },
+    {
+      "file": "intermediate-56166b9e6ef0a722.crt",
+      "sha256": "56166b9e6ef0a722b30fdb6eaa43eec5330e13d15b87e2831f18925120246092",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora SDI"
+    },
+    {
+      "file": "intermediate-573bc9d9fdffe285.crt",
+      "sha256": "573bc9d9fdffe2858bf5e1d96a1faceb2bc1dfba28c7f6f17d37b1452d14e21b",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora do SERPRO Final v5"
+    },
+    {
+      "file": "intermediate-5841942f55fb2fc3.crt",
+      "sha256": "5841942f55fb2fc3d7b1335d5e254764519a8e5c9d40ad340f5499506f34b9e6",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora SDI v2"
+    },
+    {
+      "file": "intermediate-5907c4fefab9d31f.crt",
+      "sha256": "5907c4fefab9d31fec655ecba0338e1fb7f67b2758eb18991cea848b83d64db9",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=DigitalSign Certificacao Digital Ltda, CN=AC DIGITALSIGN G2"
+    },
+    {
+      "file": "intermediate-594eaad4b41eeee6.crt",
+      "sha256": "594eaad4b41eeee6a5559c6a11e3a40c69ae0e8ab0d408c79e617dce65a37ab0",
+      "role": "intermediate",
+      "subject": "C=BR, OU=AC SyngularID, O=ICP-Brasil, CN=AC Validar Multipla"
+    },
+    {
+      "file": "intermediate-59671d3ca4ba1709.crt",
+      "sha256": "59671d3ca4ba1709e2642b3ce23f429af65109980fb08667a307cdbbb861a7a2",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC MAXIMUS TECNOLOGIA E EVENTOS v5 G2"
+    },
+    {
+      "file": "intermediate-5c7e4e9a86ada517.crt",
+      "sha256": "5c7e4e9a86ada51745b358416845260227797920a1e92455fd0cc38a8683684a",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v12, CN=AC Certisign G8"
+    },
+    {
+      "file": "intermediate-5ef6d9f8cffc9aa5.crt",
+      "sha256": "5ef6d9f8cffc9aa545e7036e7b14fc1a25950d4aa372e1fe4b1d097556520b58",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC SENHA DIGITAL BRASIL"
+    },
+    {
+      "file": "intermediate-6009ef4aa27a8658.crt",
+      "sha256": "6009ef4aa27a86583035547f6059a3007973cef18bbe3edb2b8e06b57876acda",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC DIGITALSIGN ACP G2"
+    },
+    {
+      "file": "intermediate-604d250f86bd1a6f.crt",
+      "sha256": "604d250f86bd1a6f3ecc3384d5d1afe4df29908437834ee99f8107e939a0ee34",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC SAFEWEB"
+    },
+    {
+      "file": "intermediate-606fc30b100c25e0.crt",
+      "sha256": "606fc30b100c25e04db34a9a84026a46f13024293a27a8820559c21e7121a031",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC Certisign G7"
+    },
+    {
+      "file": "intermediate-65a511ea2f90d518.crt",
+      "sha256": "65a511ea2f90d51858466ce5efe89a0bdea889b2d503c2bcee1393370e0a938e",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC Imprensa Oficial SP RFB G5"
+    },
+    {
+      "file": "intermediate-671afbc66c57a9a1.crt",
+      "sha256": "671afbc66c57a9a14ba9e508215689dd0adc06d756b39873d014dee9446c7159",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC ONLINE RFB v5"
+    },
+    {
+      "file": "intermediate-67968337ac886e11.crt",
+      "sha256": "67968337ac886e1140a1246d738bfc16a83cbdd25a3b4ab01a737451b0ad9258",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC ONLINE BRASIL v5"
+    },
+    {
+      "file": "intermediate-7200a1ecbde3745f.crt",
+      "sha256": "7200a1ecbde3745f6c5d66bdc1ccdb92b759fcd362c6bda05bfb21cafc2640ca",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC Certisign ICP-Brasil SSL EV G4"
+    },
+    {
+      "file": "intermediate-72118bc36c98d488.crt",
+      "sha256": "72118bc36c98d488db05f86b81e72cc91bbbfc39ad0f6b7dd5c593a814fcc306",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC VALID PLUS TIMESTAMPING"
+    },
+    {
+      "file": "intermediate-7372a9a3f50b6fa2.crt",
+      "sha256": "7372a9a3f50b6fa226984796aa8fb2ec5280c82919fbbc8c3a6c02bdddec1983",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora SEFAZCE"
+    },
+    {
+      "file": "intermediate-73864904db5f5b86.crt",
+      "sha256": "73864904db5f5b8613278655481f381606f2229757685963cbdb857d54cc34d7",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC EGBA RFB"
+    },
+    {
+      "file": "intermediate-7486218dbd4da64e.crt",
+      "sha256": "7486218dbd4da64eb07244aa72268ccce1bfc4f2f459785bba94a985bc223a5b",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC SEMPRE CD"
+    },
+    {
+      "file": "intermediate-7610ee8f192064b3.crt",
+      "sha256": "7610ee8f192064b386d68fdcf5802101717d42d084d342a66f0dbf70b5586dac",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora INFOCOMEX"
+    },
+    {
+      "file": "intermediate-7773708211286021.crt",
+      "sha256": "7773708211286021f032f8b8ef1616321bb4fa7a04a1c3d20f0f96e3ffdeb22b",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora BRASIL CERTEC"
+    },
+    {
+      "file": "intermediate-7a9ae707beb8908d.crt",
+      "sha256": "7a9ae707beb8908dc88cfdc801f2c9b4ed66d37e85b03f6a2b7771edecafb6f5",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC QUALITYCERT v5"
+    },
+    {
+      "file": "intermediate-7cf0664d0a0280af.crt",
+      "sha256": "7cf0664d0a0280af4c25c5f5bd959e1018b256dac252e9ac4aa3f220083ee58d",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SMIME, CN=AC CERTISIGN-JUS G6"
+    },
+    {
+      "file": "intermediate-7eff456ff2865e9a.crt",
+      "sha256": "7eff456ff2865e9a38b742e0bae1aa0ba25f8aea5b1d5e8b588e2705c4b190f7",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC BR RFB G4"
+    },
+    {
+      "file": "intermediate-7f392e5815df2b1d.crt",
+      "sha256": "7f392e5815df2b1ddbc1903b42050277d6cc14801659c86b9120f17a6acf8604",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC CCN COMPANHIA CERTIFICADORA NACIONAL v5"
+    },
+    {
+      "file": "intermediate-8205691374ca964d.crt",
+      "sha256": "8205691374ca964d5a43b498977aa7696b4714277153d98f42ea95f4559c889b",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, CN=SERASA Certificadora Digital v5"
+    },
+    {
+      "file": "intermediate-8219df0b7f4b827b.crt",
+      "sha256": "8219df0b7f4b827b10e697e596ca8929e6e2b1dbb7a2ec66c412c9b2e9738483",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC REDE IDEIA CD"
+    },
+    {
+      "file": "intermediate-84526ba744010ff0.crt",
+      "sha256": "84526ba744010ff061b62fb3c1a14e55e5ec8fd2caa408bcfea3a6c5c35664b9",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v6, CN=AC VALID-JUS v6"
+    },
+    {
+      "file": "intermediate-84e6af2cbe1ee07e.crt",
+      "sha256": "84e6af2cbe1ee07efaa5cbb6de836ccc2caf2a1d5a7f7bff540c9064f8236414",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC PRODESP SP, CN=AC PRODESP v1"
+    },
+    {
+      "file": "intermediate-85e0ff14f9f03c13.crt",
+      "sha256": "85e0ff14f9f03c13d3325e3f295043bec165580c7b46aa587bcb67930aebe503",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC CERTIPE CD"
+    },
+    {
+      "file": "intermediate-896ce2edcb57e440.crt",
+      "sha256": "896ce2edcb57e440ab954090ba20a85efebec8f9ccdf44dd7330ed1f1461184e",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=Autoridade Certificadora FECOMERCIO MG RFB"
+    },
+    {
+      "file": "intermediate-89bf8cd2432279cf.crt",
+      "sha256": "89bf8cd2432279cf381de570523befc6a5002721d87b09016af66c089eb710ca",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora INFOCOMEX v2"
+    },
+    {
+      "file": "intermediate-89cd0739a274e879.crt",
+      "sha256": "89cd0739a274e8797ea351d247575835b806fa2cc087d9aeec83afd8a5361dff",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC SINCOR G5"
+    },
+    {
+      "file": "intermediate-8b65077a359c7cff.crt",
+      "sha256": "8b65077a359c7cff8aa009fef3ca7a1fa2222c3b916839032b61be510ffb9289",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SMIME, CN=AC SERASA-JUS v5"
+    },
+    {
+      "file": "intermediate-8bdcd22c54623388.crt",
+      "sha256": "8bdcd22c54623388e8136c429b9d6154afa1e025d3ea96e76391ebd4be9aaaeb",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC PRODESP SP"
+    },
+    {
+      "file": "intermediate-8d01ef2f5e067966.crt",
+      "sha256": "8d01ef2f5e067966e6faab359ab6485be29fff4c6565f0eece668d009a31cef7",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC SOLUTI Multipla v5"
+    },
+    {
+      "file": "intermediate-946e26b4a7f203d0.crt",
+      "sha256": "946e26b4a7f203d08236e7acceb36d43122623a28554f51485ec7a890389ecc8",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC SAFEWEB RFB v5"
+    },
+    {
+      "file": "intermediate-95ad29b4dee566d3.crt",
+      "sha256": "95ad29b4dee566d3ca9397adf51d4762a4c5b313e7de2cd4b5c663c11161ad70",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC REDE IDEIA RFB"
+    },
+    {
+      "file": "intermediate-9764276f287d2e51.crt",
+      "sha256": "9764276f287d2e51f5b7b638bbe4f8590c94a2e358661d49ef18f274e31ee9a4",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC MAXIMUS TECNOLOGIA E EVENTOS v5"
+    },
+    {
+      "file": "intermediate-98c0db4be77ee438.crt",
+      "sha256": "98c0db4be77ee4386a0c8aa125aadb1e2475fac5893ec741622035634d98d8a5",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC ACD v5"
+    },
+    {
+      "file": "intermediate-99c49483f43b2175.crt",
+      "sha256": "99c49483f43b2175340e0e0f1523b4db435fc655cec455bd913bc3b1e368656f",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC CERTFACIL v5"
+    },
+    {
+      "file": "intermediate-9b7b02eb0e52bc20.crt",
+      "sha256": "9b7b02eb0e52bc20cd77ccfd072aa5a2e4d3fb33357db355ff9918b97ae4949f",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC SAFEWEB TIMESTAMPING"
+    },
+    {
+      "file": "intermediate-9cf927f528b1f288.crt",
+      "sha256": "9cf927f528b1f288128e79e6d8b2ea5f09c63c7d0baf5b8704fad25d739ae8cb",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC INFOCO DIGITAL v5"
+    },
+    {
+      "file": "intermediate-9dd4c6b7b8367499.crt",
+      "sha256": "9dd4c6b7b8367499bf4e4e41c6252606667a8a9020086cf2e6fab8f60cc61209",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC Certisign ICP-Brasil SSL G2"
+    },
+    {
+      "file": "intermediate-9ee13b41a93c70b5.crt",
+      "sha256": "9ee13b41a93c70b523802a36f56307fccd306b8a9bbe7d2125634d8b4dd34a5b",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Instituto Nacional de Metrologia Qualidade e Tecnologia INMETRO, CN=AC Soluti OM-BR"
+    },
+    {
+      "file": "intermediate-9f00d5c3ec64edc3.crt",
+      "sha256": "9f00d5c3ec64edc3079ad73596e0c9f0a8378bd648a24a55fd5a61ca001c612b",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, OU=CSPB-7, CN=AC SOLUTI SPB v5"
+    },
+    {
+      "file": "intermediate-a22843430d023caf.crt",
+      "sha256": "a22843430d023caf03036bf6a2d453016af60db2aa422ac52ae2d543c92e4dd1",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC REDE BRASIL v5"
+    },
+    {
+      "file": "intermediate-a2f580b3268cd5eb.crt",
+      "sha256": "a2f580b3268cd5eb12a07e2c4bd61a2b135c40a5c32d6dadc9d56c731bc73015",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SMIME, CN=AC SERPRO-JUS v5"
+    },
+    {
+      "file": "intermediate-a3a925a335bd1aac.crt",
+      "sha256": "a3a925a335bd1aac8021595449e1dcbbfe56169d25d0250e67f64333ba65b062",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SSL, CN=AC VALID-JUS SSL v5"
+    },
+    {
+      "file": "intermediate-a3af70d506f0fbd2.crt",
+      "sha256": "a3af70d506f0fbd23b92bd06bf95ea2cb8376e48a60ebd97ea31dcd55ba91e31",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v12, CN=AC SOLUTI v12"
+    },
+    {
+      "file": "intermediate-a42aa80d495dc93b.crt",
+      "sha256": "a42aa80d495dc93b87e47d3fda07bdba3137fe4973219a5d8300fb98abaa9729",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC PRIME v5"
+    },
+    {
+      "file": "intermediate-a44cee4668543d90.crt",
+      "sha256": "a44cee4668543d9085dcda72a02e0479746d68a81ac125ff696779388349a855",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC VALID BRASIL SSL"
+    },
+    {
+      "file": "intermediate-a8ab1a0f28c3260f.crt",
+      "sha256": "a8ab1a0f28c3260f7ffd082c3624216c9d034bb24c5c73e523369c7a8c7b6061",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=DigitalSign Certificacao Digital Ltda, CN=AC DIGITALSIGN G3"
+    },
+    {
+      "file": "intermediate-a9258c8748813d17.crt",
+      "sha256": "a9258c8748813d1759574a123193bb5be339cc80e15bc50a71d0c894e0eb0dd9",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC PRODEMGE RFB G4"
+    },
+    {
+      "file": "intermediate-a984e2c0ab86240f.crt",
+      "sha256": "a984e2c0ab86240fa21a1efb09e6391d97226084a144d7f3fb89331a97b01769",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., OU=CSPB-2, CN=AC Certisign SPB G6"
+    },
+    {
+      "file": "intermediate-ab4ccb78708da976.crt",
+      "sha256": "ab4ccb78708da9766b524d95eed37125f8d41d5e69a196afaa0e087bc1a6199f",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=Autoridade Certificadora de Defesa"
+    },
+    {
+      "file": "intermediate-ad58b34ecfa6b19d.crt",
+      "sha256": "ad58b34ecfa6b19d7b8db06b4b8b2b6956c95460f66418bc7c2140a38728213f",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC FENACOR RFB"
+    },
+    {
+      "file": "intermediate-adcca4dfa81bedb3.crt",
+      "sha256": "adcca4dfa81bedb3e7a2cd9093e44e07d12b6aedeefb73b3f1ae8b0c028c9df2",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v12, CN=Autoridade Certificadora da Justica v6"
+    },
+    {
+      "file": "intermediate-adf6bb8fa61393a8.crt",
+      "sha256": "adf6bb8fa61393a87e4c2baef396884b8e26e0a1ce52e8b1eb83305a01a1f005",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC CERTDATA BRASIL"
+    },
+    {
+      "file": "intermediate-ae507dc6403212d1.crt",
+      "sha256": "ae507dc6403212d158baf50a5d2c62e044e3e76fcfaafd003fff4e3e94dd4a72",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=CSPB-6, CN=AC VALID SPB v5"
+    },
+    {
+      "file": "intermediate-ae65fb8cc08603f3.crt",
+      "sha256": "ae65fb8cc08603f3e7488a87875ff540361525041f8a92293fe2d27e21ac929f",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, OU=CSPB-6, CN=AC VALID AE"
+    },
+    {
+      "file": "intermediate-aebd28d10a387a56.crt",
+      "sha256": "aebd28d10a387a562d6649f75fe8c23139b258bac00644d055d455f578ed98d9",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=CODESIGNING, CN=AC VALID-JUS CODESIGNING v5"
+    },
+    {
+      "file": "intermediate-af5be224d0465aeb.crt",
+      "sha256": "af5be224d0465aeb1b78f1eefc798f7ab447784dea5789fbd9398f6f201e1d23",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora SIRIUS"
+    },
+    {
+      "file": "intermediate-b0d6c908d56a83cb.crt",
+      "sha256": "b0d6c908d56a83cba4c6e8786cacd7acb2fa475f39e396eac78207bdbd1b3245",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC VALID PLUS CODESIGNING"
+    },
+    {
+      "file": "intermediate-b282cb240b4c06b7.crt",
+      "sha256": "b282cb240b4c06b743c3d6806306de7b0f7c5b32f8f1ca6cf7f485b9b73d2994",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC VALID BRASIL CODESIGNING"
+    },
+    {
+      "file": "intermediate-b3f5bab854939df4.crt",
+      "sha256": "b3f5bab854939df4a87e3c9a05c95af477af8c0664af6afeae1e0402c5aaf3ef",
+      "role": "intermediate",
+      "subject": "C=BR, OU=AC SyngularID, O=ICP-Brasil, CN=AC SyngularID Multipla"
+    },
+    {
+      "file": "intermediate-b6a9580dc24283f2.crt",
+      "sha256": "b6a9580dc24283f24331940d2795cd36f6f964980b4d2db8fc6b17c47f900041",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora do SERPRO Final v6"
+    },
+    {
+      "file": "intermediate-b822e7be87a3a086.crt",
+      "sha256": "b822e7be87a3a08614aa98f228ec202e72c4cc3ceac45811c8fa49cb4d0cba1c",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID V12, CN=AC VALID BRASIL V12"
+    },
+    {
+      "file": "intermediate-b9d461be023eba0a.crt",
+      "sha256": "b9d461be023eba0a4159f0c2088a7b0937b465f28e5e4609c489966122c124a9",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC VALID SSL EV"
+    },
+    {
+      "file": "intermediate-bab7617cf06669b2.crt",
+      "sha256": "bab7617cf06669b2279ca4563ef423c7a8f9413b82d9a78946fb53463916ab10",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC CERTIFICA ANAPOLIS v5"
+    },
+    {
+      "file": "intermediate-bd2d3dd514cc9523.crt",
+      "sha256": "bd2d3dd514cc95233c67875d38af7350d8c97197ec1c9712712426f7910a5673",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC SEMPRE RFB v2"
+    },
+    {
+      "file": "intermediate-bf8fd4b71f4f28c5.crt",
+      "sha256": "bf8fd4b71f4f28c5a33cd4d6539cb798468331045d4df54191021a99dc569364",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC INTERCERT v5"
+    },
+    {
+      "file": "intermediate-c036f0d564597f6c.crt",
+      "sha256": "c036f0d564597f6cfb6dfc641fb185745ffa33cd39fd6b3a19c95b738fab44c3",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, OU=CSPB-1, CN=AC SERPRO AE"
+    },
+    {
+      "file": "intermediate-c3d643168bebdc1f.crt",
+      "sha256": "c3d643168bebdc1fa1f05d566c9adaf7612a2553dc61f32af262bfbd6a4f6d5a",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC FCDL SC v5"
+    },
+    {
+      "file": "intermediate-c477be990d738f85.crt",
+      "sha256": "c477be990d738f85849a32598410867fb911803b961830d2981da095e7cb1f37",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SSL, CN=AC SOLUTI-JUS SSL v5"
+    },
+    {
+      "file": "intermediate-c691ada9a1b1783b.crt",
+      "sha256": "c691ada9a1b1783bf314882f1e6920f0f5bc08ca4ada8932e931a4d3dd2160ec",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v6, CN=Instituto Nacional de Metrologia Qualidade e Tecnologia INMETRO"
+    },
+    {
+      "file": "intermediate-c6a19a83e915af0d.crt",
+      "sha256": "c6a19a83e915af0d4bb734e3573253d8fa49ff0c7a4d64bfce74c255ac657b83",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora INVIA"
+    },
+    {
+      "file": "intermediate-c7c1dbdbedb7d4c7.crt",
+      "sha256": "c7c1dbdbedb7d4c7731257d87f589f652060932db83e569323237ef33fe46f80",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=CSPB-1, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora do SERPRO Final SSL"
+    },
+    {
+      "file": "intermediate-c9f5e9b378d6033a.crt",
+      "sha256": "c9f5e9b378d6033a7482884b43c17468525d528b8916c8bed53fde9f7610da6f",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora IDFEDERAL v2"
+    },
+    {
+      "file": "intermediate-ca9a2a85587c647e.crt",
+      "sha256": "ca9a2a85587c647e4cd39c0df41bbe35436bdbb2f9c8e8db0ccad337ba2c4a7e",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v12, CN=Autoridade Certificadora da Presidencia da Republica v6"
+    },
+    {
+      "file": "intermediate-cabe8868f8a44065.crt",
+      "sha256": "cabe8868f8a440654ac001a9f4c2afae3fb72ad40064a313c1bacc582eb91179",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, CN=SERASA CD SSL V5"
+    },
+    {
+      "file": "intermediate-cac80181b69cf858.crt",
+      "sha256": "cac80181b69cf858b74e7ddb2b76f92de12d81c35651c02292981b8a73cadc94",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC FCDL SC v5 G2"
+    },
+    {
+      "file": "intermediate-cb221aa0328fc39a.crt",
+      "sha256": "cb221aa0328fc39af3de56c456db5c05a121575c154c0288a47a3e51975bb15f",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC CERTBANK"
+    },
+    {
+      "file": "intermediate-cb4ad36062963731.crt",
+      "sha256": "cb4ad3606296373120587021c7dc792bc510b333d1659a5370347d4e2aee54b8",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v12, CN=AC DIGITALSIGN ACP G3"
+    },
+    {
+      "file": "intermediate-cb83c51cba86f0c2.crt",
+      "sha256": "cb83c51cba86f0c2963a0de73c48e6838465a794e62b5d88764b8878f03ef697",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC DOCCLOUD RFB v2"
+    },
+    {
+      "file": "intermediate-cbd2c483ba6b9595.crt",
+      "sha256": "cbd2c483ba6b95951e3fe4eb6b508a4e2ba1f691eb62b00b270e221657bc3d91",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SMIME, CN=AC VALID-JUS v5"
+    },
+    {
+      "file": "intermediate-cc65265d76c4a4d0.crt",
+      "sha256": "cc65265d76c4a4d0910d68857374a3650cc0963fc507f756b5ac0ebb5e230cf1",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v6, CN=AC CERTISIGN-JUS G7"
+    },
+    {
+      "file": "intermediate-cd647d91432c616e.crt",
+      "sha256": "cd647d91432c616e494b8a5320e2e192049770134402346761f038ca890cee0b",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora DIGITAL CERTY"
+    },
+    {
+      "file": "intermediate-ce4b7242fd483845.crt",
+      "sha256": "ce4b7242fd4838450f2c1b3e9dbbcb609a4464f54b860a90c24a83727731f56d",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC DIGISEC v5"
+    },
+    {
+      "file": "intermediate-d36b7d21fb54bc6c.crt",
+      "sha256": "d36b7d21fb54bc6c0d610a8f93becf5b95d492a120b7a4f910a2c8461fd6758e",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC Certisign ICP-Brasil SSL EV G3"
+    },
+    {
+      "file": "intermediate-d455ccbd9f1fc4b5.crt",
+      "sha256": "d455ccbd9f1fc4b5357bdb1d546d68142e2c0bac40984ae0707deebfa03d4aea",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC PRODESP RFB v1"
+    },
+    {
+      "file": "intermediate-d47ec8a15b110dd5.crt",
+      "sha256": "d47ec8a15b110dd53758163e9fa95b86782ab80db56dfabcc76323efebd22f08",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC CERTIFICA MINAS v5"
+    },
+    {
+      "file": "intermediate-d4d6b400d9115b93.crt",
+      "sha256": "d4d6b400d9115b93d8a82f3a58b30efe3c836b41d4a89b2defed07b87f4a63d5",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SSL, CN=AC CERTISIGN-JUS SSL G6"
+    },
+    {
+      "file": "intermediate-d5e9797dfb7bf549.crt",
+      "sha256": "d5e9797dfb7bf5496aba9e33cc023cd4c9fa964cece6413b1caaf95d9a46df3f",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC SOLUTI v5"
+    },
+    {
+      "file": "intermediate-d766b4efb62758c9.crt",
+      "sha256": "d766b4efb62758c9ed613e9a0ce6fe23afb91a5915736f809c59643fcf832e08",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC VALID PLUS v5"
+    },
+    {
+      "file": "intermediate-d822f287c5c4c7fb.crt",
+      "sha256": "d822f287c5c4c7fb9af2da33412b7cad64cd5f784c6791211ab53242004c3e65",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC Prodemge RFB"
+    },
+    {
+      "file": "intermediate-d8289eec959bc932.crt",
+      "sha256": "d8289eec959bc9322adc1ab593fe05b4b5a36550d3ad3ffaf97ce066fab287fd",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC LINK CD"
+    },
+    {
+      "file": "intermediate-d8594dbb2d8a8a5f.crt",
+      "sha256": "d8594dbb2d8a8a5fd6342e2374ee63c566be856c3103fa77579d44e0166abd36",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v12, CN=AC Safeweb v12"
+    },
+    {
+      "file": "intermediate-d860934e2e31b7f4.crt",
+      "sha256": "d860934e2e31b7f44144682b70a27a3257198bafb9735bfb351c7580eaea3389",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC Safeweb v12, CN=AC SAFEWEB CD V12"
+    },
+    {
+      "file": "intermediate-d9a194a3d58d046b.crt",
+      "sha256": "d9a194a3d58d046b6ce691ce338338565350e55000ce99ce73da1846331be607",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=SERASA Autoridade Certificadora Principal v5"
+    },
+    {
+      "file": "intermediate-d9d20fdfaa679f29.crt",
+      "sha256": "d9d20fdfaa679f29ab821b99a22619bcdfd9996cf0f9007132a2b44deb09ade2",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC A R A CERTIFICACAO DIGITAL v5"
+    },
+    {
+      "file": "intermediate-db59732e0a721264.crt",
+      "sha256": "db59732e0a721264d85f45c3fe48e4bb52fa2c9dbc594128c4af1624180ce81e",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SMIME, CN=AC SOLUTI-JUS v5"
+    },
+    {
+      "file": "intermediate-dcf0f0719ce8cb37.crt",
+      "sha256": "dcf0f0719ce8cb37d47bbb06913140d456ac5afae6ece45e73b05cc7cf28c293",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC SOLUTI RFB V5"
+    },
+    {
+      "file": "intermediate-dddaf7c7cdfe2b89.crt",
+      "sha256": "dddaf7c7cdfe2b8985c3fd2fb8693ae8aae9172e8efa39b2630585f477971412",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=Autoridade Certificadora da Justica v5"
+    },
+    {
+      "file": "intermediate-de6adc0924a11707.crt",
+      "sha256": "de6adc0924a11707eb276a2c930cc81120b26ffbe9e8d11d1defc37235a367b0",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC SAFETECH CD"
+    },
+    {
+      "file": "intermediate-df085184cbacac8c.crt",
+      "sha256": "df085184cbacac8c6969830e089d39ccb1a36d3e34c6521310e48dfc36ad7a30",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=ORDEM DOS ADVOGADOS DO BRASIL CONSELHO FEDERAL, CN=AC OAB G3"
+    },
+    {
+      "file": "intermediate-dfc057878b965143.crt",
+      "sha256": "dfc057878b9651434abbaaf1617c3dd582c86e9e28e79432f6fd1dfc0c9490e0",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC Certisign Multipla G7"
+    },
+    {
+      "file": "intermediate-dfd22ae1a1828e9b.crt",
+      "sha256": "dfd22ae1a1828e9bd1467256415a4e8c891223e573f7f5f3fab8fc5b015c9e68",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SMIME, CN=AC CERTISIGN-JUS G5"
+    },
+    {
+      "file": "intermediate-e11dc7f56edfa637.crt",
+      "sha256": "e11dc7f56edfa6378598593bc4911e20433db4060ec039e0408b724ee4ecbc53",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC Notarial RFB G4"
+    },
+    {
+      "file": "intermediate-e12110bdba639416.crt",
+      "sha256": "e12110bdba639416f77b5d72ec9411743b7130e05ab4e62fa86f3be13c43c384",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v12, CN=AC Secretaria da Receita Federal do Brasil v5"
+    },
+    {
+      "file": "intermediate-e1c02dba18ddbc34.crt",
+      "sha256": "e1c02dba18ddbc3494fc6b88ce611f261ede51f4f32d4abdbb120f4a7f2d81a8",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora ZAPSIGN"
+    },
+    {
+      "file": "intermediate-e2911b916e907349.crt",
+      "sha256": "e2911b916e907349d78bce460fcd0ad271e26eddbfd86436db012d32bedec742",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC VALID BRASIL v5"
+    },
+    {
+      "file": "intermediate-e3903d7144614eae.crt",
+      "sha256": "e3903d7144614eaed59c7c55b67a1d45c499fd2a3d77fdc7e33d207405fa8686",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC SOLUTI v5 G2"
+    },
+    {
+      "file": "intermediate-e767181f74546c95.crt",
+      "sha256": "e767181f74546c9533a886337433c4b2f8ddcb91dc0a6e2ccb2b98badef5a2a7",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC SEGURA ID v5"
+    },
+    {
+      "file": "intermediate-e90125fab99d465b.crt",
+      "sha256": "e90125fab99d465b0b81640c297c2c135d4cd8a577538020b433cf52b1f631b6",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC Instituto Fenacon RFB G3"
+    },
+    {
+      "file": "intermediate-ea03818335e30379.crt",
+      "sha256": "ea03818335e30379ae288007b52549b9d9a49f902987216c955d6122234e41ba",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC SOLUTI SSL EV G4"
+    },
+    {
+      "file": "intermediate-ec3e6c4fa34d75fa.crt",
+      "sha256": "ec3e6c4fa34d75fae2341e14ce0ece978ed78cdfd72ef92f4c8cd0edb797f0cb",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC SAFEWEB CD"
+    },
+    {
+      "file": "intermediate-ec464ed5384f3a3c.crt",
+      "sha256": "ec464ed5384f3a3c3545b9502044983a7b19b797aebbcc49c6cab9ab1b54cafe",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora IDFEDERAL"
+    },
+    {
+      "file": "intermediate-ecc1c456d81a7a69.crt",
+      "sha256": "ecc1c456d81a7a698a6b8fda97904acc5ea7ddf342e11a1de44b9b8543c95e53",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora NACIONAL"
+    },
+    {
+      "file": "intermediate-ed1715aaace79d96.crt",
+      "sha256": "ed1715aaace79d96311af89c838a365ff2cbf54b26d252a35974062b6c28aac3",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=Autoridade Certificadora SERPRO v4"
+    },
+    {
+      "file": "intermediate-ee6b089eb60f63f6.crt",
+      "sha256": "ee6b089eb60f63f6a6d928b0c13a5cc9137b675929df3c2a61817f527125494f",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC Certisign Multipla SSL"
+    },
+    {
+      "file": "intermediate-f03edb7e8ebf1cf2.crt",
+      "sha256": "f03edb7e8ebf1cf22eb2840b67480decbb44d850629a6c3430f274c72aa2deb3",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v12, CN=AC SyngularID v12"
+    },
+    {
+      "file": "intermediate-f0d5eeb08adbdda1.crt",
+      "sha256": "f0d5eeb08adbdda194f5633f2df5e40162ea10caa30b056567e1e526de813aad",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC SIG BRASIL"
+    },
+    {
+      "file": "intermediate-f47545f34cf3fe01.crt",
+      "sha256": "f47545f34cf3fe011927fc5ed9605cf62e93c724d1cb1134a2f569af9b614af1",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC SAFETECH RFB v5"
+    },
+    {
+      "file": "intermediate-f8f99f87499f2557.crt",
+      "sha256": "f8f99f87499f2557068ca844172d5b1b1312f390ae0d10760dbbbdd2ed898b53",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=AC DIGITAL MAIS, CN=AC DIGITAL MULTIPLA G1"
+    },
+    {
+      "file": "intermediate-fa662f2bc3599ec5.crt",
+      "sha256": "fa662f2bc3599ec5a6001b00e3b5f7862dde69769a9dec5f37b10a101236904d",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC SIC RFB"
+    },
+    {
+      "file": "intermediate-fd3ec97d678ccfd5.crt",
+      "sha256": "fd3ec97d678ccfd55d022f3ed3f5c88b264aea7188e28ef1a55b076409892ae6",
+      "role": "intermediate",
+      "subject": "C=BR, ST=SC, L=Florianopolis, OU=AC SyngularID v12, O=ICP-Brasil, CN=AC SyngularID Multipla v12"
+    },
+    {
+      "file": "intermediate-fdc7c45269060cc2.crt",
+      "sha256": "fdc7c45269060cc210d4b0e991829a117b195ddb8a4e47e62b20c418cb433fb7",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC Certisign Tempo G3"
+    },
+    {
+      "file": "intermediate-fe0f538f7516323f.crt",
+      "sha256": "fe0f538f7516323f77918731618e87c091df071e95cde4d917a60190cadedc64",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC Certisign Tempo G2"
+    },
+    {
+      "file": "intermediate-ff453d9ee60ad18c.crt",
+      "sha256": "ff453d9ee60ad18ca2e0d94c08f3ec151cbe14b76ff9949c2815cde5be158055",
+      "role": "intermediate",
+      "subject": "C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC CONSULTI BRASIL RFB"
+    },
+    {
+      "file": "root-1437394beb7eb041.crt",
+      "sha256": "1437394beb7eb04180a94c480319f432dc27ca9d6ebc036b73f10e2a17a7d7d8",
+      "role": "root",
+      "subject": "C=BR, O=ICP-Brasil, OU=Instituto Nacional de Tecnologia da Informacao - ITI, CN=Autoridade Certificadora Raiz Brasileira v11"
+    },
+    {
+      "file": "root-3b3ef39649ba13e1.crt",
+      "sha256": "3b3ef39649ba13e10a99bc042cfc112723d8e0503326174f15ab89941a0f33e0",
+      "role": "root",
+      "subject": "C=BR, O=ICP-Brasil, OU=Instituto Nacional de Tecnologia da Informacao - ITI, CN=Autoridade Certificadora Raiz Brasileira v10"
+    },
+    {
+      "file": "root-5bd85f219695dabe.crt",
+      "sha256": "5bd85f219695dabe6cf3d4bd713d9bd8e41b2323194022acf1acd658daef148a",
+      "role": "root",
+      "subject": "C=BR, O=ICP-Brasil, OU=Instituto Nacional de Tecnologia da Informacao - ITI, CN=Autoridade Certificadora Raiz Brasileira v5"
+    },
+    {
+      "file": "root-a91e45782e58755d.crt",
+      "sha256": "a91e45782e58755dffc6621cb05c2342db74398ffc6e930b0b3a23325a3bfdfd",
+      "role": "root",
+      "subject": "C=BR, O=ICP-Brasil, OU=Instituto Nacional de Tecnologia da Informacao - ITI, CN=Autoridade Certificadora Raiz Brasileira v6"
+    },
+    {
+      "file": "root-ce6c66c73e41b128.crt",
+      "sha256": "ce6c66c73e41b12881ea8a9b8cb7efef9a482ea012c3cd3b843667e37a7a145c",
+      "role": "root",
+      "subject": "C=BR, O=ICP-Brasil, OU=Instituto Nacional de Tecnologia da Informacao - ITI, CN=Autoridade Certificadora Raiz Brasileira v12"
+    }
+  ]
+}

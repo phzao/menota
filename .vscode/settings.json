@@ -1,0 +1,10 @@
+{
+  "eslint.workingDirectories": [
+    { "directory": "./apps/api" },
+    { "directory": "./apps/manager" }
+  ],
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports": "never"
+  }
+}
