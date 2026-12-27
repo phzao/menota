@@ -1,0 +1,1 @@
+ALTER TABLE "nfse_operations" ADD COLUMN "original_request_sha256" varchar(80);

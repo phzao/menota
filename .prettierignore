@@ -1,0 +1,15 @@
+node_modules/
+**/node_modules/
+**/dist/
+**/.next/
+**/build/
+**/coverage/
+**/.turbo/
+**/out/
+*.tsbuildinfo
+pnpm-lock.yaml
+.env
+.env.*
+!.env.example
+schemas/
+apps/api/src/modules/dps/infra/schemas/

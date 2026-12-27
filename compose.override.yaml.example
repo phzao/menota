@@ -1,0 +1,6 @@
+# Copy to compose.override.yaml to publish the API for integrations on this computer.
+# Integrations authenticate with an API key created in the panel.
+services:
+  api:
+    ports:
+      - '127.0.0.1:3001:3001'

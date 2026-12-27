@@ -1,0 +1,2 @@
+DROP INDEX "nfse_operation_replaces_unique";--> statement-breakpoint
+CREATE UNIQUE INDEX "nfse_operation_replaces_unique" ON "nfse_operations" USING btree ("replaces_operation_id") WHERE "nfse_operations"."replaces_operation_id" IS NOT NULL AND "nfse_operations"."state" NOT IN ('discarded', 'rejected', 'authorized');
