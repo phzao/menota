@@ -16,6 +16,7 @@ Este histórico reúne as mudanças por etapa. A numeração das etapas do paine
 - Novas consultas `GET /v1/operations/by-idempotency-key` e `GET /v1/operations/similar`.
 - O painel mantém o identificador do formulário na URL, recupera a nota ao recarregar a página e avisa sobre emissão com o mesmo tomador e valor nas últimas 24 horas.
 - Uma nota pode ser substituída de novo depois de uma substituição descartada ou rejeitada por regra. Uma substituição rejeitada manualmente bloqueia nova substituição e cancelamento da nota original até ser confirmada.
+- Baixar e restaurar backup pelo painel voltam a funcionar. O navegador omitia a origem desses formulários, e o painel respondia “Requisição recusada pelo painel”.
 - O lint impede imports que atravessam camadas ou acessam arquivos privados de outro módulo, recusa ciclos e pede `import type` para tipos.
 - O ESLint organiza os imports da API e do painel e remove os que não têm uso. `pnpm lint:fix` aplica as correções, e `pnpm lint` continua só apontando os problemas.
 - O repositório de emissão foi dividido em ciclo da operação, consultas e resolução administrativa. As consultas ao banco não mudaram.
